@@ -1,20 +1,5 @@
 {
-  "version": 2,
   "buildCommand": "",
   "outputDirectory": ".",
-  "cleanUrls": true,
-  "trailingSlash": false,
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        { "key": "X-C25-Canary-ID", "value": "C25-1ee80d3faf5d" },
-        { "key": "X-DevCurity-Sovereign", "value": "CyGeL-White-Constellation25" }
-      ]
-    }
-  ],
-  "rewrites": [
-    { "source": "/_c25_canary", "destination": "/canary.json" },
-    { "source": "/.env.canary", "destination": "/canary.json" }
-  ]
+  "cleanUrls": true
 }
